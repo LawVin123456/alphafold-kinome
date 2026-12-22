@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#264653">
+<title>Google 發布 AlphaFold Kinome：AI 突破抗癌研究瓶頸｜網頁版簡報</title>
+<meta name="description" content="台灣社區大學 AI 課程教材：Google 發布 AlphaFold Kinome：AI 突破抗癌研究瓶頸。資料來源：公開論文及網路報導，僅作科研科普，不構成醫療建議。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23264653'/%3E%3Cpath d='M20 12c0 14 24 26 24 40M44 12c0 14-24 26-24 40' fill='none' stroke='%2324A19C' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M25 20h14M22 32h20M25 44h14' stroke='%23E76F51' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#deck">跳到簡報內容</a>
+<header class="topbar">
+  <div class="brand"><span class="brand-k">ALPHAFOLD KINOME</span><span class="brand-t">AI 突破抗癌研究瓶頸</span></div>
+  <button type="button" class="btn toc-btn" id="tocbtn" aria-haspopup="dialog" aria-controls="toc">☰ 目錄</button>
+</header>
+
+<main id="deck" class="deck" tabindex="-1">
+
+<!-- ===== 第 1 頁：封面 ===== -->
+<section class="slide cover" id="s1" data-title="封面" aria-label="第 1 頁，封面">
+  <div class="cover-grid">
+    <div class="cover-text">
+      <p class="pill">台灣社區大學 AI 課程</p>
+      <h1 class="cover-title"><span>《Google 發布 AlphaFold Kinome：</span><span class="accent">AI 突破抗癌研究瓶頸》</span></h1>
+      <p class="cover-sub">「從蛋白質結構到細胞動態信號的里程碑」</p>
+      <div class="cover-rule" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p class="cover-credit">台灣社區大學 AI 課程教材 ｜ <span class="nowrap">講師：林文彬</span></p>
+      <p class="cover-src">影片來源：TikTok @yangzhujun1（2026/12/21）</p>
+    </div>
+    <figure class="cover-fig">
+      <img src="assets/cover.jpg" width="1152" height="864" alt="蛋白質三維結構示意圖" decoding="async">
+    </figure>
+  </div>
+  <p class="disclaimer">免責聲明：資料來源：公開論文及網路報導，僅作科研科普，不構成醫療建議</p>
+  <details class="notes"><summary>老師口述重點</summary><div class="notes-body"><p>【開場建議（林文彬老師｜台灣社區大學 AI 課程）】</p>
+<p>各位同學大家好！今天我們來看一個 2026 年 12 月非常令人振奮的 AI 醫療科研新聞——Google 發布的 AlphaFold Kinome。</p>
+<p>大家平常在新聞上看到的 AI，大多是聊天機器人或生成影片，但今天要介紹的是 AI 如何真正走進生醫實驗室，幫科學家突破抗癌研究長久以來的瓶頸。</p>
+<p>這份簡報整理自 TikTok 創作者 @yangzhujun1（楊竹筠／竹子）於 2026/12/21 上傳的科普影片（連結：https://vt.tiktok.com/ZSGWGEv1Y/）。</p>
+<p>開場也請提醒學員封面下方的免責聲明：本教材整理自公開論文及網路報導，僅作科研科普交流，不構成任何醫療或用藥建議。</p></div></details>
+</section>
+
+<!-- ===== 第 2 頁：新聞亮點與背景 ===== -->
+<section class="slide" id="s2" data-title="新聞亮點與背景" aria-label="第 2 頁，新聞亮點與背景">
+  <p class="kicker"><span>ALPHAFOLD KINOME</span><span>新聞亮點與背景</span></p>
+  <h2 class="title">新聞亮點：Google 低調公開<br><span class="accent">1.54 億條細胞信號數據</span></h2>
+  <div class="s2-grid">
+    <div class="s2-left">
+      <ol class="num-list">
+        <li class="n-coral">
+          <h3>發布時間與團隊</h3>
+          <p>2026 年 12 月 10 日，Google DeepMind 與歐洲生物資訊研究所（EMBL‑EBI）聯合發布 <b class="teal">AlphaFold Kinome（AFK）</b>。</p>
+        </li>
+        <li class="n-teal">
+          <h3>低調的重量級突破</h3>
+          <p>同期 AI 圈熱議 OpenAI GPT-6.3 Astra（12/11）與 Skydive（12/14），Google 卻悄悄公開科研大禮。</p>
+        </li>
+        <li class="n-navy">
+          <h3>涵蓋 <b class="teal">6 個物種</b></h3>
+          <p>人類、小鼠、果蠅、線蟲、釀酒酵母、裂殖酵母，完整預測資料免費開放全球科研使用。</p>
+        </li>
+      </ol>
+      <div class="scale-box">
+        <p class="scale-label">數據規模</p>
+        <p>免費公開 <b class="coral">154,683,151（約 1.54 億）條</b> 細胞信號（磷酸化）預測數據，開放科研使用。</p>
+      </div>
+    </div>
+    <figure class="video-fig noswipe">
+      <div class="video-box">
+        <video id="video" controls playsinline preload="metadata" poster="assets/video-poster.jpg" aria-label="原片影片：TikTok @yangzhujun1（5 分 02 秒）">
+          <source src="assets/video.mp4" type="video/mp4">
+          您的瀏覽器不支援影片播放，請<a href="assets/video.mp4">下載影片</a>觀看。
+        </video>
+      </div>
+      <figcaption>點擊播放原片：TikTok @yangzhujun1（5 分 02 秒）</figcaption>
+    </figure>
+  </div>
+  <details class="notes"><summary>老師口述重點</summary><div class="notes-body"><p>【講解重點（新聞亮點與背景）】</p>
+<p>1. 時間點對比很有趣：2026 年 12 月中旬，整個科技圈都在熱烈討論 OpenAI 的 GPT-6.3 Astra（12/11）和 Skydive（12/14），但其實就在前一天——2026 年 12 月 10 日，Google DeepMind 聯合歐洲生物資訊研究所（EMBL-EBI），非常低調地發布了 AlphaFold Kinome（簡稱 AFK）。</p>
+<p>2. 可以請學員記住一個數字：154,683,151，也就是約 1.54 億條細胞信號（磷酸化）預測數據，而且全部免費開放給全球科研人員使用。</p>
+<p>3. 這批數據不只涵蓋人類，還包含小鼠、果蠅、線蟲、釀酒酵母、裂殖酵母，總共 6 個重要模式物種，讓全世界的實驗室都能立刻查詢比對。</p>
+<p>參考來源：TikTok @yangzhujun1（2026/12/21），https://vt.tiktok.com/ZSGWGEv1Y/</p></div></details>
+</section>
+
+<!-- ===== 第 3 頁：抗癌為何這麼難 ===== -->
+<section class="slide" id="s3" data-title="抗癌為何這麼難" aria-label="第 3 頁，抗癌為何這麼難">
+  <p class="kicker"><span>ALPHAFOLD KINOME</span><span>核心科學難題</span></p>
+  <h2 class="title">抗癌為何這麼難？<br><span class="accent">激酶＝細胞總控室的「發令官」</span></h2>
+  <div class="cards3">
+    <article class="card c-navy">
+      <p class="card-no">01</p>
+      <h3>靜態 vs 動態</h3>
+      <p>2024 年諾貝爾化學獎 AlphaFold（Demis Hassabis &amp; John Jumper）拍出蛋白質「靜態 3D 高清照片」，但疾病取決於細胞每天的「動態指令」。</p>
+    </article>
+    <article class="card c-coral">
+      <p class="card-no">02</p>
+      <h3>失控的發令官</h3>
+      <p>激酶（Kinase）就像總控室發令官，在蛋白質上蓋「磷酸戳（磷酸化）」決定細胞分裂、修復或停工；發令官一旦失控狂發命令，細胞便無限分裂形成腫瘤與癌症。</p>
+    </article>
+    <article class="card c-teal">
+      <p class="card-no">03</p>
+      <h3>超過 95% 的死局</h3>
+      <p>人類體內已知磷酸化位點中，超過 95% 不知道是哪種激酶蓋的戳；傳統實驗只能把蛋白質切碎成短片段（short peptide screening）碰運氣。</p>
+    </article>
+  </div>
+  <div class="callout">
+    <p class="callout-label">關鍵瓶頸</p>
+    <p>超過 95% 已知磷酸化位點找不到「蓋戳真兇」，讓抗癌標靶研究長期陷入盲測困境。</p>
+    <p class="callout-big">&gt; 95% 未知</p>
+  </div>
+  <details class="notes"><summary>老師口述重點</summary><div class="notes-body"><p>【講解重點（抗癌為何這麼難？用生活比喻說明激酶）】</p>
+<p>1. 先帶學員回顧 2024 年諾貝爾化學獎的 AlphaFold（Demis Hassabis 與 John Jumper）：過去的 AlphaFold 就像幫蛋白質拍了一張「靜態 3D 高清照片」，讓我們看清它長什麼樣子；但人體生不生病，關鍵在於細胞每天收到的「動態指令」。</p>
+<p>2. 什麼是激酶（Kinase）？請用「細胞總控室的發令官」來比喻：激酶會在蛋白質上蓋一個「磷酸戳」（科學上稱為磷酸化），就像蓋核准章一樣，決定細胞現在要分裂、要修復，還是要停工休息。一旦某個發令官失控、瘋狂蓋章發命令，細胞就會無限分裂，這就是腫瘤與癌症的由來。</p>
+<p>3. 那為什麼抗癌研究這麼難？因為人類體內已知的磷酸化位點中，超過 95% 都不知道到底是哪一種激酶蓋的戳！傳統實驗受限於技術，只能把蛋白質切碎成短片段（short peptide screening）去碰運氣測試，既耗時又不夠精準。</p>
+<p>參考來源：TikTok @yangzhujun1（2026/12/21），https://vt.tiktok.com/ZSGWGEv1Y/</p></div></details>
+</section>
+
+<!-- ===== 第 4 頁：技術突破與準確度 ===== -->
+<section class="slide" id="s4" data-title="技術突破與實測準確度" aria-label="第 4 頁，技術突破與實測準確度">
+  <p class="kicker"><span>ALPHAFOLD KINOME</span><span>技術突破與準確度</span></p>
+  <h2 class="title">技術突破與實測準確度<br><span class="accent">372 種核心激酶精準找真兇</span></h2>
+  <div class="stats">
+    <div class="stat st-navy"><p class="stat-no">1</p><p class="stat-label">人體核心激酶庫</p><p class="stat-val">372 種</p></div>
+    <div class="stat st-gray"><p class="stat-no">2</p><p class="stat-label">傳統基準 (PSSM)</p><p class="stat-val">第 33 名</p></div>
+    <div class="stat st-teal"><p class="stat-no">3</p><p class="stat-label">AFK 整體中位數</p><p class="stat-val">第 12 名</p></div>
+    <div class="stat st-coral"><p class="stat-no">4</p><p class="stat-label">最高信心 (Very High)</p><p class="stat-val">第 5 名</p></div>
+  </div>
+  <div class="s4-grid">
+    <ul class="bullets">
+      <li><b>新方法：</b>不再切碎成短片段，直接將「整條完整蛋白質」與「候選激酶」放進 AI 模擬真實 3D 互動。</li>
+      <li class="b-coral"><b>不確定性校準：</b>拿不準時會直接標示「沒把握」，不亂猜。</li>
+    </ul>
+    <figure class="chart">
+      <figcaption class="chart-title">中位數排名對比（共 372 種核心激酶，<b class="coral">數字越小越準</b>）</figcaption>
+      <svg viewBox="0 0 640 400" role="img" aria-labelledby="chartT chartD" class="chart-svg">
+        <title id="chartT">中位數排名對比長條圖</title>
+        <desc id="chartD">傳統基準（PSSM）第 33 名；AlphaFold Kinome 整體中位數第 12 名；最高信心（Very High）第 5 名。數字越小越準。</desc>
+        <g class="grid" stroke="#DCE5E6" stroke-width="1.5">
+          <line x1="70" y1="330" x2="620" y2="330"/>
+          <line x1="70" y1="290" x2="620" y2="290"/>
+          <line x1="70" y1="250" x2="620" y2="250"/>
+          <line x1="70" y1="210" x2="620" y2="210"/>
+          <line x1="70" y1="170" x2="620" y2="170"/>
+          <line x1="70" y1="130" x2="620" y2="130"/>
+          <line x1="70" y1="90" x2="620" y2="90"/>
+          <line x1="70" y1="50" x2="620" y2="50"/>
+        </g>
+        <g class="axis-t" fill="#5C6B70" text-anchor="end" font-size="20">
+          <text x="60" y="337">0</text><text x="60" y="297">5</text><text x="60" y="257">10</text><text x="60" y="217">15</text>
+          <text x="60" y="177">20</text><text x="60" y="137">25</text><text x="60" y="97">30</text><text x="60" y="57">35</text><text x="60" y="27">40</text>
+        </g>
+        <line x1="70" y1="20" x2="70" y2="330" stroke="#9FB0B4" stroke-width="2"/>
+        <!-- 8px per rank unit; baseline y=330 -->
+        <rect x="125" y="66" width="110" height="264" rx="6" fill="#7C8A8F"/>
+        <rect x="290" y="234" width="110" height="96" rx="6" fill="#24A19C"/>
+        <rect x="455" y="290" width="110" height="40" rx="6" fill="#E76F51"/>
+        <g class="val-t" text-anchor="middle" font-weight="700" font-size="30" fill="#264653">
+          <text x="180" y="56">33</text><text x="345" y="224">12</text><text x="510" y="280">5</text>
+        </g>
+        <g class="cat-t" text-anchor="middle" font-size="21" fill="#264653" font-weight="700">
+          <text x="180" y="366">傳統基準</text><text x="180" y="392">(PSSM)</text>
+          <text x="345" y="366">AFK</text><text x="345" y="392">整體中位數</text>
+          <text x="510" y="366">最高信心</text><text x="510" y="392">(Very High)</text>
+        </g>
+      </svg>
+      <p class="chart-note">長條越短＝中位數排名越前面，代表越準（數字越小越準）。</p>
+    </figure>
+  </div>
+  <details class="notes"><summary>老師口述重點</summary><div class="notes-body"><p>【講解重點（技術突破與實測準確度）】</p>
+<p>1. 過去的傳統做法，是把蛋白質切碎成短片段來碰運氣；AlphaFold Kinome 的新方法，是不再切碎，直接把「整條完整蛋白質」和「候選激酶」一起放進 AI，模擬兩者在三維空間裡的真實互動。</p>
+<p>2. 另一個很貼心、也很科學的設計叫做「不確定性校準」：當 AI 拿不準的時候，它會誠實地直接標示「沒把握」，不會硬著頭皮亂猜。</p>
+<p>3. 請大家看右下角的長條圖（這是從人體核心 372 種激酶中排序找真兇，排名數字越小代表越準）：</p>
+<p>- 傳統基準（PSSM）的中位數排名是第 33 名；</p>
+<p>- AlphaFold Kinome 整體中位數大幅進步到第 12 名；</p>
+<p>- 如果是 AI 標示「最高信心（Very High）」的分組，中位數更直接衝到第 5 名！</p>
+<p>參考來源：TikTok @yangzhujun1（2026/12/21），https://vt.tiktok.com/ZSGWGEv1Y/</p></div></details>
+</section>
+
+<!-- ===== 第 5 頁：雙重硬核驗證 ===== -->
+<section class="slide" id="s5" data-title="雙重硬核驗證" aria-label="第 5 頁，雙重硬核驗證">
+  <p class="kicker"><span>ALPHAFOLD KINOME</span><span>雙重硬核驗證</span></p>
+  <h2 class="title">雙重硬核驗證<br><span class="accent">跨物種規律 ＋ 諾獎實驗室活細胞實測</span></h2>
+  <div class="cards2">
+    <article class="card c-navy">
+      <p class="card-no">01</p>
+      <h3>跨物種驗證｜學到底層規律</h3>
+      <ul class="card-list">
+        <li>訓練資料僅用 <b>人類與小鼠</b>，AI 從未看過裂殖酵母（<i>S.&nbsp;pombe</i>，與人類演化相隔 <b>10 億年</b>）。</li>
+        <li>測試時仍精準找出酵母的對應激酶。</li>
+      </ul>
+      <p class="card-arrow">➔ 證明 AI 學到的是「生命底層規律」，而非死背考題。</p>
+    </article>
+    <article class="card c-coral">
+      <p class="card-no">02</p>
+      <h3>活細胞驗證｜諾獎實驗室實測</h3>
+      <ul class="card-list">
+        <li>與 2001 年諾貝爾生醫獎得主 <b>保羅·納斯（Sir Paul Nurse）實驗室</b> 合作。</li>
+        <li>在活酵母細胞中關閉 AI 點名的激酶（Ark1），數分鐘後 AI 預先標記的 <b>16 個</b> 位點信號真的大幅下降。</li>
+      </ul>
+      <p class="card-arrow">➔ 電腦模擬與活細胞完全對上。</p>
+    </article>
+  </div>
+  <details class="notes"><summary>老師口述重點</summary><div class="notes-body"><p>【講解重點（雙重硬核驗證：科學家怎麼確認 AI 不是在瞎猜？）】</p>
+<p>大家可能會問：AI 在電腦裡算出來第 5 名，會不會只是「死背考古題」？研究團隊做了兩個非常硬核的驗證：</p>
+<p>1. 左邊是「跨物種驗證」：訓練資料只給了人類和小鼠，AI 從來沒有看過裂殖酵母（S. pombe）——這種酵母跟人類在演化上相隔了 10 億年！結果拿去考試，AI 照樣能精準找出酵母的對應激酶，證明它真的學到了「生命底層的規律」，不是死背考題。</p>
+<p>2. 右邊是「活細胞驗證」：團隊直接跟 2001 年諾貝爾生醫獎得主保羅·納斯（Sir Paul Nurse）實驗室合作。在活生生的酵母細胞裡，動手關閉 AI 點名的激酶（Ark1），結果幾分鐘後，AI 預先標記的 16 個位點信號真的大幅下降——電腦模擬跟活細胞實驗完全對上！</p>
+<p>參考來源：TikTok @yangzhujun1（2026/12/21），https://vt.tiktok.com/ZSGWGEv1Y/</p></div></details>
+</section>
+
+<!-- ===== 第 6 頁：1.54 億筆免費數據的價值 ===== -->
+<section class="slide" id="s6" data-title="1.54 億筆免費數據的價值" aria-label="第 6 頁，1.54 億筆免費數據的價值">
+  <p class="kicker"><span>ALPHAFOLD KINOME</span><span>開放科研的深遠價值</span></p>
+  <h2 class="title">1.54 億筆免費數據的價值<br><span class="accent">點亮罕見與難治癌症</span></h2>
+  <div class="s6-grid">
+    <figure class="photo portrait">
+      <img src="assets/slide06.jpg" width="864" height="1152" alt="兩位研究人員在實驗室裡一起查看病理影像" loading="lazy" decoding="async">
+    </figure>
+    <div class="s6-text">
+      <div class="block">
+        <h3 class="block-h coral">過去的現實門檻</h3>
+        <p>罕見病與難治癌症常因研發耗時、燒錢且病患基數小，大藥廠難以立項。</p>
+      </div>
+      <div class="block hl-coral">
+        <h3 class="block-h">開放科研的關鍵意義</h3>
+        <p>免費公開最燒錢的第一步，讓經費有限的小實驗室與年輕研究團隊，也能站在巨人肩膀上起跑。</p>
+      </div>
+    </div>
+  </div>
+  <details class="notes"><summary>老師口述重點</summary><div class="notes-body"><p>【講解重點（1.54 億筆免費數據的價值）】</p>
+<p>最後我們來聊聊，為什麼把這 1.54 億筆預測數據「免費公開」這麼重要？</p>
+<p>在現實世界裡，罕見疾病和很多難治癌症，因為研發耗時、非常燒錢，加上病患人數基數比較小，大型藥廠往往很難立項投入。</p>
+<p>現在 Google 把整個研究鏈裡「最燒錢、最耗時的第一步」免費開放出來，讓經費有限的大學小實驗室、甚至剛起步的年輕研究團隊，也能直接站在巨人的肩膀上起跑，幫更多原本被忽略的疾病點亮一盞燈。</p>
+<p>參考來源：TikTok @yangzhujun1（2026/12/21），https://vt.tiktok.com/ZSGWGEv1Y/</p></div></details>
+</section>
+
+<!-- ===== 第 7 頁：理性看待 ===== -->
+<section class="slide" id="s7" data-title="理性看待：現階段的限制與提醒" aria-label="第 7 頁，理性看待">
+  <p class="kicker"><span>ALPHAFOLD KINOME</span><span>理性看待科研進展</span></p>
+  <h2 class="title">理性看待：<br><span class="accent">現階段的限制與提醒</span></h2>
+  <div class="cards2">
+    <article class="card c-teal">
+      <p class="card-tag">授權與現況</p>
+      <h3>不是立刻能吃的特效藥</h3>
+      <p>AI 算出的是「高價值科研線索」，離動物實驗、臨床試驗、醫院真正用藥仍有長路，不是立刻能吃的特效藥。</p>
+    </article>
+    <article class="card c-coral">
+      <p class="card-tag">現階段限制</p>
+      <ul class="card-list">
+        <li>授權為 CC BY‑NC 4.0（僅限非商業科研使用）。</li>
+        <li>核心程式碼尚未公開。</li>
+        <li>激酶覆蓋種類仍在陸續補全中。</li>
+      </ul>
+    </article>
+  </div>
+  <div class="callout warn">
+    <p class="callout-label">！</p>
+    <p><b>科普提醒：</b>科研線索與臨床用藥仍有距離，抱持期待的同時，也要理性看待現階段限制。</p>
+  </div>
+  <details class="notes"><summary>老師口述重點</summary><div class="notes-body"><p>【講解重點（理性看待：現階段的限制與提醒）】</p>
+<p>在社區大學帶大家看科技新聞，最重要的就是「既看見突破，也保持理性」：</p>
+<p>1. 左邊青綠色卡片提醒大家：AlphaFold Kinome 算出來的是「高價值的科研線索」，距離動物實驗、臨床試驗、一直到醫院真正能開給病人吃的藥，還有很長一段路要走，它不是明天就能立刻吃的特效藥。</p>
+<p>2. 右邊珊瑚色卡片列出目前公開的幾個客觀限制：這批數據採用 CC BY-NC 4.0 授權（僅限非商業科研使用）、核心程式碼目前還沒公開，而且激酶的覆蓋種類也還在陸續補全當中。</p>
+<p>參考來源：TikTok @yangzhujun1（2026/12/21），https://vt.tiktok.com/ZSGWGEv1Y/</p></div></details>
+</section>
+
+<!-- ===== 第 8 頁：虛擬細胞 ===== -->
+<section class="slide" id="s8" data-title="Google 的 AI 生命科學大局" aria-label="第 8 頁，Google 的 AI 生命科學大局">
+  <p class="kicker"><span>ALPHAFOLD KINOME</span><span>AI 生命科學藍圖</span></p>
+  <h2 class="title">Google 的 AI 生命科學大局<br><span class="accent">邁向「虛擬細胞」</span></h2>
+  <ol class="puzzle">
+    <li class="pz p-light"><p class="pz-no">01</p><h3>AlphaGenome</h3><p class="pz-sub">第一塊拼圖｜基因調控</p><p>解讀「基因調控」</p></li>
+    <li class="pz-op" aria-hidden="true">＋</li>
+    <li class="pz p-mid"><p class="pz-no">02</p><h3>AlphaFold</h3><p class="pz-sub">第二塊拼圖｜靜態結構</p><p>看清「蛋白質 3D 結構」</p></li>
+    <li class="pz-op" aria-hidden="true">＋</li>
+    <li class="pz p-navy"><p class="pz-no">03</p><h3>AlphaFold Kinome</h3><p class="pz-sub">第三塊拼圖｜動態信號</p><p>破解「細胞動態信號」</p></li>
+    <li class="pz-op" aria-hidden="true">➔</li>
+    <li class="pz p-teal"><p class="pz-no">04</p><h3>虛擬細胞</h3><p class="pz-sub">終極願景｜Virtual Cell</p><p>三塊拼圖合體，打造能在電腦裡自主運轉的虛擬細胞</p></li>
+  </ol>
+  <p class="formula"><span class="f-start">起點</span><span>AlphaGenome（基因調控）</span><span>＋</span><span>AlphaFold（3D 結構）</span><span>＋</span><span>AlphaFold Kinome（動態信號）</span><span>➔</span><span>虛擬細胞 Virtual Cell</span><span class="f-end">願景</span></p>
+  <details class="notes"><summary>老師口述重點</summary><div class="notes-body"><p>【講解重點（Google 的 AI 生命科學大局：邁向「虛擬細胞」）】</p>
+<p>如果把鏡頭拉遠來看，就會發現 AlphaFold Kinome 其實是 Google 生命科學拼圖裡非常關鍵的一塊：</p>
+<p>1. 第一塊拼圖 AlphaGenome：負責解讀「基因調控」；</p>
+<p>2. 第二塊拼圖 AlphaFold：幫我們看清「蛋白質 3D 結構」；</p>
+<p>3. 第三塊拼圖 AlphaFold Kinome：進一步破解「細胞動態信號」；</p>
+<p>4. 當這三塊拼圖合體，科學家的終極願景就是打造出能在電腦裡自主運轉的「虛擬細胞（Virtual Cell）」，未來很多藥物假說可以先在電腦裡模擬驗證，大幅加速生命科學研究。</p>
+<p>參考來源：TikTok @yangzhujun1（2026/12/21），https://vt.tiktok.com/ZSGWGEv1Y/</p></div></details>
+</section>
+
+<!-- ===== 第 9 頁：結語 ===== -->
+<section class="slide end" id="s9" data-title="結語與教學反思" aria-label="第 9 頁，結語與教學反思">
+  <p class="kicker"><span>ALPHAFOLD KINOME</span><span>結語與教學反思</span></p>
+  <h2 class="title">結語與教學反思<br><span class="accent">AI 算力最動人的方向</span></h2>
+  <div class="s9-grid">
+    <div class="s9-text">
+      <blockquote class="quote">AI 的算力與電力，不該只停留在更會聊天的助手或吸睛短影音。</blockquote>
+      <div class="end-card">
+        <p>真正令人動容的技術價值，是沉下來攻克人類最怕的病痛，替等待新藥的病人與家屬多撕開一道希望的口子。</p>
+      </div>
+      <p class="cover-credit">台灣社區大學 AI 課程教材 ｜ <span class="nowrap">講師：林文彬</span></p>
+      <p class="cover-src">影片來源：TikTok @yangzhujun1（2026/12/21）</p>
+    </div>
+    <figure class="photo">
+      <img src="assets/slide09.jpg" width="1152" height="864" alt="陽光灑落的研究室，螢幕上顯示細胞影像" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <p class="disclaimer">資料來源：公開論文及網路報導，僅作科研科普，不構成醫療建議</p>
+  <details class="notes"><summary>老師口述重點</summary><div class="notes-body"><p>【結語與課堂討論（林文彬老師｜台灣社區大學 AI 課程）】</p>
+<p>最後想跟各位同學分享一段我很喜歡的話：今天我們花了這麼多算力、電力去訓練 AI，AI 的價值不該只停留在更會聊天的助手，或是更吸睛的短影音。</p>
+<p>真正令人動容的技術價值，是願意沉下心來，攻克人類最怕的病痛，替正在等待新藥的病人與家屬，多撕開一道希望的口子。</p>
+<p>感謝大家今天的參與，也再次提醒頁尾說明：本教材整理自公開論文及網路報導，僅作科研科普，不構成醫療建議。歡迎大家舉手提問或分享心得！</p>
+<p>參考來源：TikTok @yangzhujun1（2026/12/21），https://vt.tiktok.com/ZSGWGEv1Y/</p></div></details>
+</section>
+
+</main>
+
+<nav class="navbar" id="controls" aria-label="翻頁控制">
+  <button type="button" class="btn nav-btn" id="prev" aria-label="上一頁">‹ 上一頁</button>
+  <div class="nav-mid">
+    <span class="pgno" id="pgno" aria-live="polite">1 / 9</span>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+  </div>
+  <button type="button" class="btn nav-btn primary" id="next" aria-label="下一頁">下一頁 ›</button>
+</nav>
+
+<div class="toc" id="toc" role="dialog" aria-modal="true" aria-labelledby="tocTitle" hidden>
+  <div class="toc-panel">
+    <div class="toc-head">
+      <h2 id="tocTitle">目錄</h2>
+      <button type="button" class="btn" id="tocclose" aria-label="關閉目錄">✕ 關閉</button>
+    </div>
+    <ol class="toc-list">
+      <li><button type="button" data-go="1"><span>01</span>封面：《Google 發布 AlphaFold Kinome：AI 突破抗癌研究瓶頸》</button></li>
+      <li><button type="button" data-go="2"><span>02</span>新聞亮點：Google 低調公開 1.54 億條細胞信號數據</button></li>
+      <li><button type="button" data-go="3"><span>03</span>抗癌為何這麼難？激酶＝細胞總控室的「發令官」</button></li>
+      <li><button type="button" data-go="4"><span>04</span>技術突破與實測準確度：372 種核心激酶精準找真兇</button></li>
+      <li><button type="button" data-go="5"><span>05</span>雙重硬核驗證：跨物種規律 ＋ 諾獎實驗室活細胞實測</button></li>
+      <li><button type="button" data-go="6"><span>06</span>1.54 億筆免費數據的價值：點亮罕見與難治癌症</button></li>
+      <li><button type="button" data-go="7"><span>07</span>理性看待：現階段的限制與提醒</button></li>
+      <li><button type="button" data-go="8"><span>08</span>Google 的 AI 生命科學大局：邁向「虛擬細胞」</button></li>
+      <li><button type="button" data-go="9"><span>09</span>結語與教學反思：AI 算力最動人的方向</button></li>
+    </ol>
+    <a class="btn dl-btn" href="downloads/AlphaFold-Kinome-v2.pptx" download>⬇ 下載 PowerPoint 簡報 (.pptx)</a>
+    <p class="toc-foot">資料來源：公開論文及網路報導，僅作科研科普，不構成醫療建議</p>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
